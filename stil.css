@@ -1,0 +1,8 @@
+:root{--nacht:#0f1726;--fenster:#1c2b45;--lampe:#ffd49a;--text:#e9e4da;--leise:#a9b0bf}
+*{box-sizing:border-box}body{margin:0;background:var(--nacht);color:var(--text);font:18px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:40rem;margin:0 auto;padding:3rem 16px 4rem}
+.fenster{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;height:120px;margin-bottom:2.5rem}
+.fenster i{background:var(--fenster)}.fenster i:nth-child(3){background:var(--lampe);box-shadow:0 0 60px #ffd49a55}
+h1{font:400 clamp(2.2rem,8vw,3.4rem)/1.1 Didot,"Bodoni MT",Georgia,serif;margin:0 0 1rem}h2{font-size:1.15rem;color:var(--lampe);margin:2.2rem 0 .4rem}
+p,ul{margin:.4rem 0 1rem}a{color:var(--lampe)}a:focus-visible{outline:2px solid var(--lampe);outline-offset:3px}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--fenster);color:var(--leise);font-size:.95rem}
